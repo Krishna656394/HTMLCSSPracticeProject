@@ -1,0 +1,108 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.tophead{
+    width: 100%;
+    height: 40px;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+.tophead ul li{
+    list-style: none;
+    display: inline;
+    padding: 0px 10px;
+}
+
+.tophead ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.tophead ul li a:hover{
+    font-size: 115%;
+    transition: 0.3s linear;
+    color: antiquewhite;
+    background-color: red;
+}
+.middleHead{
+    width: 100%;
+    height: 100px;
+    background-color: green;
+    display: flex;
+    justify-content: left;
+    color: white;
+    align-items: center;
+    padding: 0px 100px;
+}
+.middleHead h1{
+    margin: 0px 10px;
+}
+.middleHead h4{
+    padding: 13px 0px 0px 0px;
+}
+.bottomhead{
+    width: 100%;
+    height: 40px;
+    background-color: gray;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 0px 110px;
+    
+}
+.bottomhead ul li a{
+    color: white;
+    text-decoration: none;
+}
+.bottomhead ul li{
+    list-style: none;
+    display: inline;
+    margin: 0px 10px;
+}
+.bottomhead ul li a:hover{
+    background-color: red;
+    color: antiquewhite;
+    font-size: 115%;
+    transition: 0.3 linear;
+}
+
+
+.footer{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    background-color: gray;
+    display: flex;
+    color: white;
+    padding: 0px 100px;
+    
+}
+footer h2{
+    padding: 0px 100px;
+}
+
+.main {
+    display: flex;
+}
+
+.leftMain {
+    flex: 1;   /* ye remaining space le lega */
+    padding: 10px;
+}
+
+.rightMain {
+    width: 150px;  /* fixed width */
+    background-color: #f0f0f0; /* optional for visibility */
+}
+.rightMain ul li{
+    list-style: none;
+    text-decoration: none;
+    padding: 20px;
+}

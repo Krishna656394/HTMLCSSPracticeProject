@@ -1,0 +1,61 @@
+.navbar{
+            width: 100%;
+            height: 50px;
+            background-color: gray;
+            border-radius: 18px;
+            
+
+        }
+        .navbar ul{
+            overflow: auto;
+            
+        }
+        .navbar li{
+            float: left;
+            list-style: none;
+            margin: 13px 70px;
+            
+        }
+        .navbar li a{
+            text-decoration: none;
+            color: white;
+            padding: 5px 3px;
+            
+            
+        }
+        .navbar li a:hover{
+            background-color: rgb(47, 60, 1);
+            font-size: 105%;
+            transition: 0.3s linear;
+        }
+        .searchbar{
+            float: left;
+            padding: 13px 60px;
+            color: white;
+            margin-left: 70px;
+        }
+        .navbar input{
+            border: 2px solid black;
+            border-radius: 14px;
+            padding: 3px 14px;
+        }
+        .image img{
+            margin: 5px;
+            width: 400px;
+            padding: 3px 3px;
+        }
+        .image h2{
+            float: right;
+            margin-top: 100px;
+            background-color: aquamarine;
+        }
+        .container p{
+            margin: 5px;
+            padding: 3px 3px;
+        }
+        .container h2{
+            margin: 5px 5px 0px 5px;
+            padding: 2px;
+            text-decoration-line: underline;
+            
+        }
